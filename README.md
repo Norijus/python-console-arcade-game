@@ -21,7 +21,7 @@ py PythonGame.py
 - W/A/S/D: Move up, left, down, and right across the 20x20 grid
 - Menus: Follow the on-screen prompts to start, choose level difficulty, or retry
 
-##Project Structure
+## Project Structure
 
 ```text
 PythonGame/
