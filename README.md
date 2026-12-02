@@ -23,12 +23,14 @@ py PythonGame.py
 
 ##Project Structure
 
+```text
 PythonGame/
 ├── README.md
 ├── PythonGame.py
 ├── score.csv
 └── assets/
     └── demo.gif
+```
 
 ##Quick Tips Before Starting
 
